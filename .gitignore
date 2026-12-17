@@ -1,0 +1,19 @@
+# Heavy raw & raster data (stored on Google Drive via rclone)
+data/processed/*/hyp3/zips/
+data/processed/*/hyp3/products/
+*.zip
+*.tif
+*.tiff
+*.h5
+*.he5
+
+# Python & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets (NEVER commit these!)
+.netrc
+rclone.conf
+.env
