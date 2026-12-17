@@ -2,8 +2,8 @@ name: GeoSentry Cloud Pipeline (All 3 Clusters + Google Drive Sync)
 
 on:
   schedule:
-    - cron: '0 0 1 1,5,9 *'   # submit: يوم 1 يناير، 1 مايو، 1 سبتمبر
-    - cron: '0 0 2 1,5,9 *'   # process: تاني يوم الصبح
+    - cron: '0 0 1 1,5,9 *'   
+    - cron: '0 0 2 1,5,9 *'   
   workflow_dispatch:
     inputs:
       mode:
