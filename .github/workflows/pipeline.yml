@@ -1,0 +1,79 @@
+name: GeoSentry Cloud Pipeline (All 3 Clusters + Google Drive Sync)
+
+on:
+  schedule:
+    - cron: '0 0 1 1,5,9 *'   # submit: يوم 1 يناير، 1 مايو، 1 سبتمبر
+    - cron: '0 0 2 1,5,9 *'   # process: تاني يوم الصبح
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Choose mode: submit or process'
+        required: true
+        default: 'submit'
+        type: choice
+        options:
+          - submit
+          - process
+
+permissions:
+  contents: write
+
+jobs:
+  run-geosentry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies & rclone
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          sudo apt-get update && sudo apt-get install -y rclone
+
+      - name: Create .netrc & rclone config
+        run: |
+          echo "machine urs.earthdata.nasa.gov login ${{ secrets.EARTHDATA_USER }} password ${{ secrets.EARTHDATA_PASS }}" > ~/.netrc
+          chmod 600 ~/.netrc
+          mkdir -p ~/.config/rclone
+          echo "${{ secrets.RCLONE_CONF }}" > ~/.config/rclone/rclone.conf
+
+      - name: Determine Mode (submit vs process)
+        id: mode_step
+        run: |
+          if [ "${{ github.event_name }}" == "workflow_dispatch" ]; then
+            echo "MODE=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" == "0 0 1 1,5,9 *" ]; then
+            echo "MODE=submit" >> $GITHUB_OUTPUT
+          else
+            echo "MODE=process" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Pull existing .tif products from Google Drive (for process mode)
+        if: steps.mode_step.outputs.MODE == 'process'
+        run: |
+          rclone copy gdrive:GeoSentry_Products data/processed/ --include "*/hyp3/products/**" --transfers 4 || true
+
+      - name: Run GeoSentry Pipeline (All 3 ROIs)
+        run: |
+          python -m scripts.run_automation_pipeline --roi all --mode ${{ steps.mode_step.outputs.MODE }}
+
+      - name: Push new .tif products back to Google Drive (for process mode)
+        if: steps.mode_step.outputs.MODE == 'process'
+        run: |
+          rclone copy data/processed/ gdrive:GeoSentry_Products --include "*/hyp3/products/**" --transfers 4
+
+      - name: Commit & Push Updated CSV/Parquet Outputs and Manifests
+        run: |
+          git config user.name "geosentry-bot"
+          git config user.email "bot@geosentry.local"
+          git add data/processed/*/hyp3/*_submitted_pairs.json
+          git add data/processed/*/building_timeseries_*.csv data/processed/*/building_timeseries_*.parquet || true
+          git add data/processed/*/building_features_*.csv data/processed/*/building_features_*.parquet || true
+          git diff --staged --quiet || git commit -m "chore: update GeoSentry outputs (${{ steps.mode_step.outputs.MODE }})"
+          git push
