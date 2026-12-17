@@ -1,0 +1,24 @@
+# Core & Data Handling
+numpy
+pandas
+scipy
+pyarrow
+h5py
+
+# Geospatial & Raster Processing
+geopandas
+shapely
+pyproj
+rasterio
+
+# Time-Series & Statistics
+statsmodels
+
+# Satellite Data & InSAR (ASF / HyP3 / MintPy)
+asf_search
+hyp3_sdk
+mintpy
+
+# Visualization & Interactive Maps (used in 01a & 03c)
+matplotlib
+folium
