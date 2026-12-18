@@ -1,0 +1,90 @@
+name: GeoSentry Auto Process (MintPy + Spatial Join)
+
+on:
+  schedule:
+    # Runs at 06:00 UTC on days 2 and 3 of Jan, May, Sep (24h & 48h after pipeline.yml submits jobs)
+    - cron: '0 6 2,3 1,5,9 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  process-geosentry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Micromamba (MintPy + GDAL + Rasterio)
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: geosentry
+          create-args: >-
+            -c conda-forge
+            python=3.11
+            mintpy
+            gdal
+            rasterio
+            geopandas
+            shapely
+            pyproj
+            pyarrow
+            statsmodels
+            asf_search
+            hyp3_sdk
+            matplotlib
+            folium
+
+      - name: Configure NASA Earthdata .netrc
+        run: |
+          echo "machine urs.earthdata.nasa.gov login ${{ secrets.EARTHDATA_USER }} password ${{ secrets.EARTHDATA_PASS }}" > ~/.netrc
+          chmod 600 ~/.netrc
+
+      - name: Restore previous cropped HyP3 stack from GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view hyp3-cache >/dev/null 2>&1; then
+            gh release download hyp3-cache -p "hyp3_cropped_products.tar.gz" -D /tmp
+            tar -xzf /tmp/hyp3_cropped_products.tar.gz
+            rm -f /tmp/hyp3_cropped_products.tar.gz
+          else
+            echo "No hyp3-cache release found yet — starting fresh."
+          fi
+
+      - name: Download new HyP3 jobs (auto-cropped) & Run MintPy -> Features
+        shell: bash -el {0}
+        run: |
+          micromamba activate geosentry
+          python -m scripts.run_automation_pipeline --roi all --mode process
+
+      - name: Save updated cropped HyP3 stack back to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if compgen -G "data/processed/*/hyp3/products/*/*.tif" > /dev/null; then
+            tar -czf /tmp/hyp3_cropped_products.tar.gz data/processed/*/hyp3/products
+            if gh release view hyp3-cache >/dev/null 2>&1; then
+              gh release upload hyp3-cache /tmp/hyp3_cropped_products.tar.gz --clobber
+            else
+              gh release create hyp3-cache /tmp/hyp3_cropped_products.tar.gz \
+                --title "HyP3 Cropped Interferogram Cache" \
+                --notes "Auto-maintained cropped GeoTIFF cache for incremental MintPy runs."
+            fi
+            rm -f /tmp/hyp3_cropped_products.tar.gz
+          else
+            echo "No extracted .tif products present yet; skipping cache upload."
+          fi
+
+      - name: Commit & Push Updated CSVs and Parquets
+        run: |
+          git config user.name "geosentry-bot"
+          git config user.email "bot@geosentry.local"
+          git add data/processed/*/building_timeseries_*.csv data/processed/*/building_timeseries_*.parquet || true
+          git add data/processed/*/building_features_*.csv data/processed/*/building_features_*.parquet || true
+          git add data/processed/*/ps_points_*.csv data/processed/*/ps_points_*.geojson || true
+          git diff --staged --quiet || git commit -m "chore: auto-update GeoSentry MintPy & building outputs"
+          git push
+```[cite: 2]
