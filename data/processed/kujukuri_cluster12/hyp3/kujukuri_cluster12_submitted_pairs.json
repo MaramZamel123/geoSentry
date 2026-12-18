@@ -1,7 +1,7 @@
 {
   "burst_id": "141_300920_IW1",
   "job_name": "geosentry_kujukuri_cluster12_p141",
-  "total_jobs": 407,
+  "total_jobs": 647,
   "jobs": [
     {
       "job_id": "25468d06-1be0-46da-ba16-172844504aad",
@@ -4072,6 +4072,2409 @@
       "ref_date": "2020-12-12",
       "sec_date": "2020-12-24",
       "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "f1cb815c-1035-4aee-ade1-24b17e48eead",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20201130T083333_VV_29B1-BURST",
+      "sec_granule": "S1_300920_IW1_20210105T083331_VV_6608-BURST",
+      "ref_date": "2020-11-30",
+      "sec_date": "2021-01-05",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "b16fc519-fbac-49e6-8eab-8d8cc9576329",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20201212T083332_VV_146B-BURST",
+      "sec_granule": "S1_300920_IW1_20210105T083331_VV_6608-BURST",
+      "ref_date": "2020-12-12",
+      "sec_date": "2021-01-05",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "3e77f3d9-1e81-4f09-ab2e-936ed57dc3e5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20201212T083332_VV_146B-BURST",
+      "sec_granule": "S1_300920_IW1_20210117T083330_VV_FFC7-BURST",
+      "ref_date": "2020-12-12",
+      "sec_date": "2021-01-17",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "09e5e467-525b-468e-86e7-a342985df185",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20201224T083331_VV_AABB-BURST",
+      "sec_granule": "S1_300920_IW1_20210105T083331_VV_6608-BURST",
+      "ref_date": "2020-12-24",
+      "sec_date": "2021-01-05",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "fff72a40-c425-4d4c-93b3-f48321485de3",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20201224T083331_VV_AABB-BURST",
+      "sec_granule": "S1_300920_IW1_20210117T083330_VV_FFC7-BURST",
+      "ref_date": "2020-12-24",
+      "sec_date": "2021-01-17",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "d7b149d3-5335-4c68-a5fb-6b7d8d3afc72",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20201224T083331_VV_AABB-BURST",
+      "sec_granule": "S1_300920_IW1_20210129T083330_VV_4175-BURST",
+      "ref_date": "2020-12-24",
+      "sec_date": "2021-01-29",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "3a70f794-9821-4a2a-ad90-89fa58b9377e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210105T083331_VV_6608-BURST",
+      "sec_granule": "S1_300920_IW1_20210117T083330_VV_FFC7-BURST",
+      "ref_date": "2021-01-05",
+      "sec_date": "2021-01-17",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "4bc94e9a-f596-4eef-9ea9-26d42031f1b1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210105T083331_VV_6608-BURST",
+      "sec_granule": "S1_300920_IW1_20210129T083330_VV_4175-BURST",
+      "ref_date": "2021-01-05",
+      "sec_date": "2021-01-29",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "40f4e104-9092-488e-bf7c-e543060300b9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210105T083331_VV_6608-BURST",
+      "sec_granule": "S1_300920_IW1_20210210T083330_VV_D8AF-BURST",
+      "ref_date": "2021-01-05",
+      "sec_date": "2021-02-10",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "7802ac09-c9da-43b9-84a6-770280509e3e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210117T083330_VV_FFC7-BURST",
+      "sec_granule": "S1_300920_IW1_20210129T083330_VV_4175-BURST",
+      "ref_date": "2021-01-17",
+      "sec_date": "2021-01-29",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "950c94b3-de7d-48b8-89a5-365ade1519d9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210117T083330_VV_FFC7-BURST",
+      "sec_granule": "S1_300920_IW1_20210210T083330_VV_D8AF-BURST",
+      "ref_date": "2021-01-17",
+      "sec_date": "2021-02-10",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "7d8f119e-5c60-48b5-9a2f-21355c562449",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210117T083330_VV_FFC7-BURST",
+      "sec_granule": "S1_300920_IW1_20210222T083329_VV_FC76-BURST",
+      "ref_date": "2021-01-17",
+      "sec_date": "2021-02-22",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "faeb6490-9c45-4496-9093-deed0c64aeea",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210129T083330_VV_4175-BURST",
+      "sec_granule": "S1_300920_IW1_20210210T083330_VV_D8AF-BURST",
+      "ref_date": "2021-01-29",
+      "sec_date": "2021-02-10",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "ca4b1dd2-6564-42cd-b188-6b4de89e0a43",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210129T083330_VV_4175-BURST",
+      "sec_granule": "S1_300920_IW1_20210222T083329_VV_FC76-BURST",
+      "ref_date": "2021-01-29",
+      "sec_date": "2021-02-22",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "9d278964-3bf0-415f-ae29-dd8928be4b35",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210129T083330_VV_4175-BURST",
+      "sec_granule": "S1_300920_IW1_20210306T083329_VV_9ED6-BURST",
+      "ref_date": "2021-01-29",
+      "sec_date": "2021-03-06",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "53e76edd-acc9-4099-a55f-5fab72009f00",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210210T083330_VV_D8AF-BURST",
+      "sec_granule": "S1_300920_IW1_20210222T083329_VV_FC76-BURST",
+      "ref_date": "2021-02-10",
+      "sec_date": "2021-02-22",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "f483caa6-d413-4e2c-b534-058c27f28b0d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210210T083330_VV_D8AF-BURST",
+      "sec_granule": "S1_300920_IW1_20210306T083329_VV_9ED6-BURST",
+      "ref_date": "2021-02-10",
+      "sec_date": "2021-03-06",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "4a67c931-41cc-4d4e-baa7-4ddde72e5e59",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210210T083330_VV_D8AF-BURST",
+      "sec_granule": "S1_300920_IW1_20210318T083329_VV_388E-BURST",
+      "ref_date": "2021-02-10",
+      "sec_date": "2021-03-18",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "5a5bf6c2-a287-4672-a55d-7a6558d2be7c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210222T083329_VV_FC76-BURST",
+      "sec_granule": "S1_300920_IW1_20210306T083329_VV_9ED6-BURST",
+      "ref_date": "2021-02-22",
+      "sec_date": "2021-03-06",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "83b171f2-ec45-4e23-9204-28c2ea09e038",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210222T083329_VV_FC76-BURST",
+      "sec_granule": "S1_300920_IW1_20210318T083329_VV_388E-BURST",
+      "ref_date": "2021-02-22",
+      "sec_date": "2021-03-18",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "71f1de1e-147f-4687-b15d-da3f84221c04",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210222T083329_VV_FC76-BURST",
+      "sec_granule": "S1_300920_IW1_20210330T083330_VV_3CE2-BURST",
+      "ref_date": "2021-02-22",
+      "sec_date": "2021-03-30",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "3e633acd-3ad8-462d-af78-3a8fa312f7ce",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210306T083329_VV_9ED6-BURST",
+      "sec_granule": "S1_300920_IW1_20210318T083329_VV_388E-BURST",
+      "ref_date": "2021-03-06",
+      "sec_date": "2021-03-18",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "3908a49c-83b2-4c9a-94c6-75d357ee0954",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210306T083329_VV_9ED6-BURST",
+      "sec_granule": "S1_300920_IW1_20210330T083330_VV_3CE2-BURST",
+      "ref_date": "2021-03-06",
+      "sec_date": "2021-03-30",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "fbe15da1-a900-411c-aaf4-ad2b9a37e7d3",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210306T083329_VV_9ED6-BURST",
+      "sec_granule": "S1_300920_IW1_20210411T083330_VV_FAB5-BURST",
+      "ref_date": "2021-03-06",
+      "sec_date": "2021-04-11",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "688fac18-c52e-4a8b-b991-ebe0eb7276fd",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210318T083329_VV_388E-BURST",
+      "sec_granule": "S1_300920_IW1_20210330T083330_VV_3CE2-BURST",
+      "ref_date": "2021-03-18",
+      "sec_date": "2021-03-30",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "d6bff045-feea-406c-998d-7f7481dd4b7b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210318T083329_VV_388E-BURST",
+      "sec_granule": "S1_300920_IW1_20210411T083330_VV_FAB5-BURST",
+      "ref_date": "2021-03-18",
+      "sec_date": "2021-04-11",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "223cb511-6a74-4735-b401-00da0b238c00",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210318T083329_VV_388E-BURST",
+      "sec_granule": "S1_300920_IW1_20210423T083331_VV_9F76-BURST",
+      "ref_date": "2021-03-18",
+      "sec_date": "2021-04-23",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "fb277ecb-3cf5-434a-9fa2-13a15e48d123",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210330T083330_VV_3CE2-BURST",
+      "sec_granule": "S1_300920_IW1_20210411T083330_VV_FAB5-BURST",
+      "ref_date": "2021-03-30",
+      "sec_date": "2021-04-11",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "93b4a973-3207-49a1-86df-f596b3e7eb80",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210330T083330_VV_3CE2-BURST",
+      "sec_granule": "S1_300920_IW1_20210423T083331_VV_9F76-BURST",
+      "ref_date": "2021-03-30",
+      "sec_date": "2021-04-23",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "2d7e1830-ee11-4f48-bc5d-ac44f1a75e13",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210330T083330_VV_3CE2-BURST",
+      "sec_granule": "S1_300920_IW1_20210505T083331_VV_11ED-BURST",
+      "ref_date": "2021-03-30",
+      "sec_date": "2021-05-05",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "768f0597-4fdb-4ef4-b331-118e9433b57a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210411T083330_VV_FAB5-BURST",
+      "sec_granule": "S1_300920_IW1_20210423T083331_VV_9F76-BURST",
+      "ref_date": "2021-04-11",
+      "sec_date": "2021-04-23",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "2640dae6-5372-49c4-be40-0c40f5db6e45",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210411T083330_VV_FAB5-BURST",
+      "sec_granule": "S1_300920_IW1_20210505T083331_VV_11ED-BURST",
+      "ref_date": "2021-04-11",
+      "sec_date": "2021-05-05",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "9edf0a48-fd2f-444e-8c09-f6ce566d94c5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210411T083330_VV_FAB5-BURST",
+      "sec_granule": "S1_300920_IW1_20210517T083332_VV_79B7-BURST",
+      "ref_date": "2021-04-11",
+      "sec_date": "2021-05-17",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "2c0c0f2e-6b71-40f3-a563-bab375de0eb9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210423T083331_VV_9F76-BURST",
+      "sec_granule": "S1_300920_IW1_20210505T083331_VV_11ED-BURST",
+      "ref_date": "2021-04-23",
+      "sec_date": "2021-05-05",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "fdb9cc84-8ab5-43ef-8933-b0e802cb2e6e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210423T083331_VV_9F76-BURST",
+      "sec_granule": "S1_300920_IW1_20210517T083332_VV_79B7-BURST",
+      "ref_date": "2021-04-23",
+      "sec_date": "2021-05-17",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "3c8e61f6-44db-462d-919b-6e5ae718c8f6",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210423T083331_VV_9F76-BURST",
+      "sec_granule": "S1_300920_IW1_20210529T083332_VV_EC30-BURST",
+      "ref_date": "2021-04-23",
+      "sec_date": "2021-05-29",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "2df35e3c-c82e-4d8c-a71d-3f5b475f693d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210505T083331_VV_11ED-BURST",
+      "sec_granule": "S1_300920_IW1_20210517T083332_VV_79B7-BURST",
+      "ref_date": "2021-05-05",
+      "sec_date": "2021-05-17",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "d45303e4-6bf4-4fab-9c99-087fbc5fc2b1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210505T083331_VV_11ED-BURST",
+      "sec_granule": "S1_300920_IW1_20210529T083332_VV_EC30-BURST",
+      "ref_date": "2021-05-05",
+      "sec_date": "2021-05-29",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "4f6b0bbe-1d7e-4e01-9d1c-e5515eca018c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210505T083331_VV_11ED-BURST",
+      "sec_granule": "S1_300920_IW1_20210610T083333_VV_14C9-BURST",
+      "ref_date": "2021-05-05",
+      "sec_date": "2021-06-10",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "ab420835-c6ec-41ae-862e-90d1972477f5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210517T083332_VV_79B7-BURST",
+      "sec_granule": "S1_300920_IW1_20210529T083332_VV_EC30-BURST",
+      "ref_date": "2021-05-17",
+      "sec_date": "2021-05-29",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "8ddaecde-bf54-4c91-8157-e6930eae5b68",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210517T083332_VV_79B7-BURST",
+      "sec_granule": "S1_300920_IW1_20210610T083333_VV_14C9-BURST",
+      "ref_date": "2021-05-17",
+      "sec_date": "2021-06-10",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "5529d1ff-d139-424f-b017-7cd4f48af2e4",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210517T083332_VV_79B7-BURST",
+      "sec_granule": "S1_300920_IW1_20210622T083334_VV_E701-BURST",
+      "ref_date": "2021-05-17",
+      "sec_date": "2021-06-22",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "f5992f5f-8b6c-472e-a003-d593e76bdc49",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210529T083332_VV_EC30-BURST",
+      "sec_granule": "S1_300920_IW1_20210610T083333_VV_14C9-BURST",
+      "ref_date": "2021-05-29",
+      "sec_date": "2021-06-10",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "034c21f8-89fd-4154-b58c-7307171e3757",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210529T083332_VV_EC30-BURST",
+      "sec_granule": "S1_300920_IW1_20210622T083334_VV_E701-BURST",
+      "ref_date": "2021-05-29",
+      "sec_date": "2021-06-22",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "2479e1d6-9655-4d2e-aabd-f1ab0f97d1be",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210529T083332_VV_EC30-BURST",
+      "sec_granule": "S1_300920_IW1_20210716T083335_VV_4CC2-BURST",
+      "ref_date": "2021-05-29",
+      "sec_date": "2021-07-16",
+      "temporal_baseline_days": 48
+    },
+    {
+      "job_id": "43070fba-4fca-446c-a377-166e5fe83c35",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210610T083333_VV_14C9-BURST",
+      "sec_granule": "S1_300920_IW1_20210622T083334_VV_E701-BURST",
+      "ref_date": "2021-06-10",
+      "sec_date": "2021-06-22",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "fc3c7274-f1bc-4d93-b59e-a83bd14fd448",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210610T083333_VV_14C9-BURST",
+      "sec_granule": "S1_300920_IW1_20210716T083335_VV_4CC2-BURST",
+      "ref_date": "2021-06-10",
+      "sec_date": "2021-07-16",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "09075780-7bd6-435b-99a4-d12c83960244",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210610T083333_VV_14C9-BURST",
+      "sec_granule": "S1_300920_IW1_20210728T083336_VV_7690-BURST",
+      "ref_date": "2021-06-10",
+      "sec_date": "2021-07-28",
+      "temporal_baseline_days": 48
+    },
+    {
+      "job_id": "8e83b102-3ab4-4087-a563-c8796e0d4dc8",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210622T083334_VV_E701-BURST",
+      "sec_granule": "S1_300920_IW1_20210716T083335_VV_4CC2-BURST",
+      "ref_date": "2021-06-22",
+      "sec_date": "2021-07-16",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "7347928f-98a9-4899-8f8d-d4af28ee864e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210622T083334_VV_E701-BURST",
+      "sec_granule": "S1_300920_IW1_20210728T083336_VV_7690-BURST",
+      "ref_date": "2021-06-22",
+      "sec_date": "2021-07-28",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "d6f6f6df-6995-4245-b372-598dd9cd360c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210622T083334_VV_E701-BURST",
+      "sec_granule": "S1_300920_IW1_20210809T083337_VV_9D96-BURST",
+      "ref_date": "2021-06-22",
+      "sec_date": "2021-08-09",
+      "temporal_baseline_days": 48
+    },
+    {
+      "job_id": "e759c212-de5e-4621-b5bf-e41b70cc8e64",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210716T083335_VV_4CC2-BURST",
+      "sec_granule": "S1_300920_IW1_20210728T083336_VV_7690-BURST",
+      "ref_date": "2021-07-16",
+      "sec_date": "2021-07-28",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "d11d4d9a-76f3-4a51-bf7d-04b6d8bd6511",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210716T083335_VV_4CC2-BURST",
+      "sec_granule": "S1_300920_IW1_20210809T083337_VV_9D96-BURST",
+      "ref_date": "2021-07-16",
+      "sec_date": "2021-08-09",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "f1df05f1-a8b2-41c5-be82-b595e7b05c09",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210716T083335_VV_4CC2-BURST",
+      "sec_granule": "S1_300920_IW1_20210821T083337_VV_CC1A-BURST",
+      "ref_date": "2021-07-16",
+      "sec_date": "2021-08-21",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "943c1a9a-d1ff-47ce-a4f5-c191a2234ecf",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210728T083336_VV_7690-BURST",
+      "sec_granule": "S1_300920_IW1_20210809T083337_VV_9D96-BURST",
+      "ref_date": "2021-07-28",
+      "sec_date": "2021-08-09",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "e086f96a-11cc-47f8-ac10-8fe39bdab276",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210728T083336_VV_7690-BURST",
+      "sec_granule": "S1_300920_IW1_20210821T083337_VV_CC1A-BURST",
+      "ref_date": "2021-07-28",
+      "sec_date": "2021-08-21",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "48bd9658-9db7-4fbb-9a83-691ff3a8b900",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210728T083336_VV_7690-BURST",
+      "sec_granule": "S1_300920_IW1_20210902T083338_VV_EEF9-BURST",
+      "ref_date": "2021-07-28",
+      "sec_date": "2021-09-02",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "875735d8-231b-400e-9547-49e97a32ccaa",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210809T083337_VV_9D96-BURST",
+      "sec_granule": "S1_300920_IW1_20210821T083337_VV_CC1A-BURST",
+      "ref_date": "2021-08-09",
+      "sec_date": "2021-08-21",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "504b972b-793c-44ae-90e9-8f85d463e918",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210809T083337_VV_9D96-BURST",
+      "sec_granule": "S1_300920_IW1_20210902T083338_VV_EEF9-BURST",
+      "ref_date": "2021-08-09",
+      "sec_date": "2021-09-02",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "7131b769-188f-4884-818d-c081fe9d464d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210809T083337_VV_9D96-BURST",
+      "sec_granule": "S1_300920_IW1_20210914T083338_VV_D2A1-BURST",
+      "ref_date": "2021-08-09",
+      "sec_date": "2021-09-14",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "35a0623a-03a5-4e19-836a-e2202ee73f63",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210821T083337_VV_CC1A-BURST",
+      "sec_granule": "S1_300920_IW1_20210902T083338_VV_EEF9-BURST",
+      "ref_date": "2021-08-21",
+      "sec_date": "2021-09-02",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "86177e8b-449c-4c12-a8b7-48b93ff9095e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210821T083337_VV_CC1A-BURST",
+      "sec_granule": "S1_300920_IW1_20210914T083338_VV_D2A1-BURST",
+      "ref_date": "2021-08-21",
+      "sec_date": "2021-09-14",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "7dfcb2c9-fcc6-4b36-a01c-38c8dfba0539",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210821T083337_VV_CC1A-BURST",
+      "sec_granule": "S1_300920_IW1_20210926T083339_VV_CE96-BURST",
+      "ref_date": "2021-08-21",
+      "sec_date": "2021-09-26",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "49741cf5-93f2-4ab2-9ca4-ac389212ac8a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210902T083338_VV_EEF9-BURST",
+      "sec_granule": "S1_300920_IW1_20210914T083338_VV_D2A1-BURST",
+      "ref_date": "2021-09-02",
+      "sec_date": "2021-09-14",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "f1cefebd-b3c1-4dd1-879c-b3b722952584",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210902T083338_VV_EEF9-BURST",
+      "sec_granule": "S1_300920_IW1_20210926T083339_VV_CE96-BURST",
+      "ref_date": "2021-09-02",
+      "sec_date": "2021-09-26",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "0a8ccbb0-522f-4006-b1b2-d4251cd7b283",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210902T083338_VV_EEF9-BURST",
+      "sec_granule": "S1_300920_IW1_20211008T083339_VV_1EEE-BURST",
+      "ref_date": "2021-09-02",
+      "sec_date": "2021-10-08",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "0f0f7eee-f741-4e5e-822b-2f6e39397b28",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210914T083338_VV_D2A1-BURST",
+      "sec_granule": "S1_300920_IW1_20210926T083339_VV_CE96-BURST",
+      "ref_date": "2021-09-14",
+      "sec_date": "2021-09-26",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "d120ccec-63b7-442d-97ce-55d0c72e0aba",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210914T083338_VV_D2A1-BURST",
+      "sec_granule": "S1_300920_IW1_20211008T083339_VV_1EEE-BURST",
+      "ref_date": "2021-09-14",
+      "sec_date": "2021-10-08",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "fa0d1ea0-643f-4183-9217-12e69f049608",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210914T083338_VV_D2A1-BURST",
+      "sec_granule": "S1_300920_IW1_20211020T083339_VV_11ED-BURST",
+      "ref_date": "2021-09-14",
+      "sec_date": "2021-10-20",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "881ee83b-8e2f-4f8a-a9c6-997321b77838",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210926T083339_VV_CE96-BURST",
+      "sec_granule": "S1_300920_IW1_20211008T083339_VV_1EEE-BURST",
+      "ref_date": "2021-09-26",
+      "sec_date": "2021-10-08",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "2e39799d-bf1b-415d-9f52-f66c4a7b46fc",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210926T083339_VV_CE96-BURST",
+      "sec_granule": "S1_300920_IW1_20211020T083339_VV_11ED-BURST",
+      "ref_date": "2021-09-26",
+      "sec_date": "2021-10-20",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "28bfdad0-d416-450c-81e4-37fa9b21ca19",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20210926T083339_VV_CE96-BURST",
+      "sec_granule": "S1_300920_IW1_20211101T083339_VV_2C78-BURST",
+      "ref_date": "2021-09-26",
+      "sec_date": "2021-11-01",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "4a8f444e-223e-44a4-91a6-730d1c3e659a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211008T083339_VV_1EEE-BURST",
+      "sec_granule": "S1_300920_IW1_20211020T083339_VV_11ED-BURST",
+      "ref_date": "2021-10-08",
+      "sec_date": "2021-10-20",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "bf6605ff-190c-4fea-9ec4-a1a0ef5ccd27",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211008T083339_VV_1EEE-BURST",
+      "sec_granule": "S1_300920_IW1_20211101T083339_VV_2C78-BURST",
+      "ref_date": "2021-10-08",
+      "sec_date": "2021-11-01",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "893a704f-3db5-4ce2-a0f6-de4c1a191d07",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211008T083339_VV_1EEE-BURST",
+      "sec_granule": "S1_300920_IW1_20211113T083339_VV_86D6-BURST",
+      "ref_date": "2021-10-08",
+      "sec_date": "2021-11-13",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "26bf61f9-30f0-4dea-830b-d4346d50907b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211020T083339_VV_11ED-BURST",
+      "sec_granule": "S1_300920_IW1_20211101T083339_VV_2C78-BURST",
+      "ref_date": "2021-10-20",
+      "sec_date": "2021-11-01",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "c6170af0-433a-4450-b867-20b61f39385d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211020T083339_VV_11ED-BURST",
+      "sec_granule": "S1_300920_IW1_20211113T083339_VV_86D6-BURST",
+      "ref_date": "2021-10-20",
+      "sec_date": "2021-11-13",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "788bb0ec-e419-490e-8cf9-67e5b1157246",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211020T083339_VV_11ED-BURST",
+      "sec_granule": "S1_300920_IW1_20211125T083338_VV_AB9B-BURST",
+      "ref_date": "2021-10-20",
+      "sec_date": "2021-11-25",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "e0cedd7b-6ef4-4d98-ab0c-da640970901a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211101T083339_VV_2C78-BURST",
+      "sec_granule": "S1_300920_IW1_20211113T083339_VV_86D6-BURST",
+      "ref_date": "2021-11-01",
+      "sec_date": "2021-11-13",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "99d3a620-b13c-48a1-bcdf-fd6ec4dd02f0",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211101T083339_VV_2C78-BURST",
+      "sec_granule": "S1_300920_IW1_20211125T083338_VV_AB9B-BURST",
+      "ref_date": "2021-11-01",
+      "sec_date": "2021-11-25",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "fd46759e-c947-46f8-a7e9-cf237f833fc5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211101T083339_VV_2C78-BURST",
+      "sec_granule": "S1_300920_IW1_20211207T083338_VV_4442-BURST",
+      "ref_date": "2021-11-01",
+      "sec_date": "2021-12-07",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "1e1b1d6f-f3df-46dd-afdb-1e4c65622891",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211113T083339_VV_86D6-BURST",
+      "sec_granule": "S1_300920_IW1_20211125T083338_VV_AB9B-BURST",
+      "ref_date": "2021-11-13",
+      "sec_date": "2021-11-25",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "1d51433a-7841-44a2-80f0-c19c1b5d3b25",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211113T083339_VV_86D6-BURST",
+      "sec_granule": "S1_300920_IW1_20211207T083338_VV_4442-BURST",
+      "ref_date": "2021-11-13",
+      "sec_date": "2021-12-07",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "bce23bbb-5ac5-4fa1-8e82-0795fd08c175",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211113T083339_VV_86D6-BURST",
+      "sec_granule": "S1_300920_IW1_20211219T083337_VV_299C-BURST",
+      "ref_date": "2021-11-13",
+      "sec_date": "2021-12-19",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "43071840-4845-4d3a-9f49-547731a5c02c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211125T083338_VV_AB9B-BURST",
+      "sec_granule": "S1_300920_IW1_20211207T083338_VV_4442-BURST",
+      "ref_date": "2021-11-25",
+      "sec_date": "2021-12-07",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "ebc42343-3de4-4c58-a47f-615d6f60b5ce",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211125T083338_VV_AB9B-BURST",
+      "sec_granule": "S1_300920_IW1_20211219T083337_VV_299C-BURST",
+      "ref_date": "2021-11-25",
+      "sec_date": "2021-12-19",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "da2abab9-b3fb-43c4-ac92-0d06ae11e31b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20211207T083338_VV_4442-BURST",
+      "sec_granule": "S1_300920_IW1_20211219T083337_VV_299C-BURST",
+      "ref_date": "2021-12-07",
+      "sec_date": "2021-12-19",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "7daafab5-1db8-4447-90fb-2660ff7636bd",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250508T083307_VV_B38E-BURST",
+      "sec_granule": "S1_300920_IW1_20250520T083308_VV_F810-BURST",
+      "ref_date": "2025-05-08",
+      "sec_date": "2025-05-20",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "357e8045-bf42-4a71-8609-ff47306da4e1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250508T083307_VV_B38E-BURST",
+      "sec_granule": "S1_300920_IW1_20250601T083310_VV_238E-BURST",
+      "ref_date": "2025-05-08",
+      "sec_date": "2025-06-01",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "02d832a4-6b6b-43bb-b1ec-dcb4b6c431b2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250508T083307_VV_B38E-BURST",
+      "sec_granule": "S1_300920_IW1_20250613T083310_VV_5906-BURST",
+      "ref_date": "2025-05-08",
+      "sec_date": "2025-06-13",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "c3bdf4a4-c13f-4884-ad26-5a79907b1395",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250520T083308_VV_F810-BURST",
+      "sec_granule": "S1_300920_IW1_20250601T083310_VV_238E-BURST",
+      "ref_date": "2025-05-20",
+      "sec_date": "2025-06-01",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "6c242345-c8d7-4836-bb50-4ec658dffd11",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250520T083308_VV_F810-BURST",
+      "sec_granule": "S1_300920_IW1_20250613T083310_VV_5906-BURST",
+      "ref_date": "2025-05-20",
+      "sec_date": "2025-06-13",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "b8542ce8-cc0b-47e3-bf95-bdb19b5a896a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250520T083308_VV_F810-BURST",
+      "sec_granule": "S1_300920_IW1_20250625T083311_VV_5E26-BURST",
+      "ref_date": "2025-05-20",
+      "sec_date": "2025-06-25",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "1906a70e-1c4f-4a6c-93fe-15f2cf3be7d0",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250601T083310_VV_238E-BURST",
+      "sec_granule": "S1_300920_IW1_20250613T083310_VV_5906-BURST",
+      "ref_date": "2025-06-01",
+      "sec_date": "2025-06-13",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "b92e7416-aeb7-43ac-a74d-8971c24a49a9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250601T083310_VV_238E-BURST",
+      "sec_granule": "S1_300920_IW1_20250625T083311_VV_5E26-BURST",
+      "ref_date": "2025-06-01",
+      "sec_date": "2025-06-25",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "cffd4d56-536b-47d0-a3ec-3a932b76e933",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250601T083310_VV_238E-BURST",
+      "sec_granule": "S1_300920_IW1_20250707T083312_VV_75C5-BURST",
+      "ref_date": "2025-06-01",
+      "sec_date": "2025-07-07",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "2819cba5-ddef-49fa-86f0-1378c05cdbe2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250613T083310_VV_5906-BURST",
+      "sec_granule": "S1_300920_IW1_20250625T083311_VV_5E26-BURST",
+      "ref_date": "2025-06-13",
+      "sec_date": "2025-06-25",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "d59167f5-9d7e-4f15-8ab4-b7a0d773372f",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250613T083310_VV_5906-BURST",
+      "sec_granule": "S1_300920_IW1_20250707T083312_VV_75C5-BURST",
+      "ref_date": "2025-06-13",
+      "sec_date": "2025-07-07",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "e4702532-74f8-4526-a244-5b8492970c3c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250613T083310_VV_5906-BURST",
+      "sec_granule": "S1_300920_IW1_20250719T083313_VV_849B-BURST",
+      "ref_date": "2025-06-13",
+      "sec_date": "2025-07-19",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "9e773a16-6fc4-4787-94ef-f0044b677c27",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250625T083311_VV_5E26-BURST",
+      "sec_granule": "S1_300920_IW1_20250707T083312_VV_75C5-BURST",
+      "ref_date": "2025-06-25",
+      "sec_date": "2025-07-07",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "c2509652-03d4-43a0-b1c3-565a2e02fb61",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250625T083311_VV_5E26-BURST",
+      "sec_granule": "S1_300920_IW1_20250719T083313_VV_849B-BURST",
+      "ref_date": "2025-06-25",
+      "sec_date": "2025-07-19",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "e8e58ac7-99fc-43de-b813-acb819226c37",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250625T083311_VV_5E26-BURST",
+      "sec_granule": "S1_300920_IW1_20250731T083313_VV_DA5B-BURST",
+      "ref_date": "2025-06-25",
+      "sec_date": "2025-07-31",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "e31f9ce3-a9d6-494b-ace9-aa7c7175fc1b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250707T083312_VV_75C5-BURST",
+      "sec_granule": "S1_300920_IW1_20250719T083313_VV_849B-BURST",
+      "ref_date": "2025-07-07",
+      "sec_date": "2025-07-19",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "1ae25c61-0db6-4923-b5cc-7e174345d74a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250707T083312_VV_75C5-BURST",
+      "sec_granule": "S1_300920_IW1_20250731T083313_VV_DA5B-BURST",
+      "ref_date": "2025-07-07",
+      "sec_date": "2025-07-31",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "dd275243-0a4f-4445-b075-c6e407c2b28e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250707T083312_VV_75C5-BURST",
+      "sec_granule": "S1_300920_IW1_20250812T083314_VV_D826-BURST",
+      "ref_date": "2025-07-07",
+      "sec_date": "2025-08-12",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "d724053c-1d29-480f-96f0-8939d02cc625",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250719T083313_VV_849B-BURST",
+      "sec_granule": "S1_300920_IW1_20250731T083313_VV_DA5B-BURST",
+      "ref_date": "2025-07-19",
+      "sec_date": "2025-07-31",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "90842f8e-2710-4d41-9399-6e2686b09844",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250719T083313_VV_849B-BURST",
+      "sec_granule": "S1_300920_IW1_20250812T083314_VV_D826-BURST",
+      "ref_date": "2025-07-19",
+      "sec_date": "2025-08-12",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "d4fc209a-dc63-405d-bacb-4b61aeefc0bc",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250719T083313_VV_849B-BURST",
+      "sec_granule": "S1_300920_IW1_20250824T083314_VV_AA9D-BURST",
+      "ref_date": "2025-07-19",
+      "sec_date": "2025-08-24",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "61e997b0-7c4c-4f8b-8fe8-774cf5187eca",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250731T083313_VV_DA5B-BURST",
+      "sec_granule": "S1_300920_IW1_20250812T083314_VV_D826-BURST",
+      "ref_date": "2025-07-31",
+      "sec_date": "2025-08-12",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "1b8615b7-05b1-492f-9647-4343e0866b04",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250731T083313_VV_DA5B-BURST",
+      "sec_granule": "S1_300920_IW1_20250824T083314_VV_AA9D-BURST",
+      "ref_date": "2025-07-31",
+      "sec_date": "2025-08-24",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "a38f0951-8c65-4531-9295-f1ed66292ed4",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250731T083313_VV_DA5B-BURST",
+      "sec_granule": "S1_300920_IW1_20250905T083315_VV_80B1-BURST",
+      "ref_date": "2025-07-31",
+      "sec_date": "2025-09-05",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "006d0853-554d-4215-9b1f-84fddeb0c1f5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250812T083314_VV_D826-BURST",
+      "sec_granule": "S1_300920_IW1_20250824T083314_VV_AA9D-BURST",
+      "ref_date": "2025-08-12",
+      "sec_date": "2025-08-24",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "a81a383f-aa92-45f9-8811-802f899276b8",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250812T083314_VV_D826-BURST",
+      "sec_granule": "S1_300920_IW1_20250905T083315_VV_80B1-BURST",
+      "ref_date": "2025-08-12",
+      "sec_date": "2025-09-05",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "d41b1e93-48b3-4050-8077-244da10cb684",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250812T083314_VV_D826-BURST",
+      "sec_granule": "S1_300920_IW1_20250917T083315_VV_A7A4-BURST",
+      "ref_date": "2025-08-12",
+      "sec_date": "2025-09-17",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "49e75b07-3555-491b-b337-c2525dc3c77b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250824T083314_VV_AA9D-BURST",
+      "sec_granule": "S1_300920_IW1_20250905T083315_VV_80B1-BURST",
+      "ref_date": "2025-08-24",
+      "sec_date": "2025-09-05",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "39f335fe-0867-455f-a2b6-e7beef829588",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250824T083314_VV_AA9D-BURST",
+      "sec_granule": "S1_300920_IW1_20250917T083315_VV_A7A4-BURST",
+      "ref_date": "2025-08-24",
+      "sec_date": "2025-09-17",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "60070f98-8d91-4aa3-b523-94c100e5e88b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250824T083314_VV_AA9D-BURST",
+      "sec_granule": "S1_300920_IW1_20250929T083315_VV_365D-BURST",
+      "ref_date": "2025-08-24",
+      "sec_date": "2025-09-29",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "8cbc0a81-fa57-4677-b23f-5f3535ce14ad",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250905T083315_VV_80B1-BURST",
+      "sec_granule": "S1_300920_IW1_20250917T083315_VV_A7A4-BURST",
+      "ref_date": "2025-09-05",
+      "sec_date": "2025-09-17",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "792c047f-4c5b-4499-98a3-10be0cb969f9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250905T083315_VV_80B1-BURST",
+      "sec_granule": "S1_300920_IW1_20250929T083315_VV_365D-BURST",
+      "ref_date": "2025-09-05",
+      "sec_date": "2025-09-29",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "876fff4a-9a9b-4589-87ce-3a357e43c7a9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250905T083315_VV_80B1-BURST",
+      "sec_granule": "S1_300920_IW1_20251011T083316_VV_DD15-BURST",
+      "ref_date": "2025-09-05",
+      "sec_date": "2025-10-11",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "30decf36-1d63-43c1-84cf-1d00284bafb4",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250917T083315_VV_A7A4-BURST",
+      "sec_granule": "S1_300920_IW1_20250929T083315_VV_365D-BURST",
+      "ref_date": "2025-09-17",
+      "sec_date": "2025-09-29",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "b7951ed2-3917-496d-9138-3382a017b3e6",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250917T083315_VV_A7A4-BURST",
+      "sec_granule": "S1_300920_IW1_20251011T083316_VV_DD15-BURST",
+      "ref_date": "2025-09-17",
+      "sec_date": "2025-10-11",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "4178c913-2d21-46b1-98c9-5b6f038b9299",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250917T083315_VV_A7A4-BURST",
+      "sec_granule": "S1_300920_IW1_20251023T083315_VV_491F-BURST",
+      "ref_date": "2025-09-17",
+      "sec_date": "2025-10-23",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "1b1273ef-535c-494c-8b46-0c5eeea5085f",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250929T083315_VV_365D-BURST",
+      "sec_granule": "S1_300920_IW1_20251011T083316_VV_DD15-BURST",
+      "ref_date": "2025-09-29",
+      "sec_date": "2025-10-11",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "7ee1080e-ffb8-4c8d-87dc-8027ed834873",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250929T083315_VV_365D-BURST",
+      "sec_granule": "S1_300920_IW1_20251023T083315_VV_491F-BURST",
+      "ref_date": "2025-09-29",
+      "sec_date": "2025-10-23",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "496967dc-0430-4899-a2af-2eae15d1c95a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20250929T083315_VV_365D-BURST",
+      "sec_granule": "S1_300920_IW1_20251104T083315_VV_790C-BURST",
+      "ref_date": "2025-09-29",
+      "sec_date": "2025-11-04",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "200d77b2-1d85-4065-96ab-7db8d076bbe5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251011T083316_VV_DD15-BURST",
+      "sec_granule": "S1_300920_IW1_20251023T083315_VV_491F-BURST",
+      "ref_date": "2025-10-11",
+      "sec_date": "2025-10-23",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "7e231af1-9ca0-49e6-b09a-0494a43713fa",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251011T083316_VV_DD15-BURST",
+      "sec_granule": "S1_300920_IW1_20251104T083315_VV_790C-BURST",
+      "ref_date": "2025-10-11",
+      "sec_date": "2025-11-04",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "ef490080-3481-46a3-959e-131c8bb7d4b7",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251011T083316_VV_DD15-BURST",
+      "sec_granule": "S1_300920_IW1_20251116T083315_VV_9228-BURST",
+      "ref_date": "2025-10-11",
+      "sec_date": "2025-11-16",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "79cdb419-7485-4de9-857d-5f352f20d13b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251023T083315_VV_491F-BURST",
+      "sec_granule": "S1_300920_IW1_20251104T083315_VV_790C-BURST",
+      "ref_date": "2025-10-23",
+      "sec_date": "2025-11-04",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "d94ae675-2d8e-4144-be82-1f2239fe1cc2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251023T083315_VV_491F-BURST",
+      "sec_granule": "S1_300920_IW1_20251116T083315_VV_9228-BURST",
+      "ref_date": "2025-10-23",
+      "sec_date": "2025-11-16",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "18d197c0-2132-4b84-bd38-b075d988c877",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251023T083315_VV_491F-BURST",
+      "sec_granule": "S1_300920_IW1_20251128T083314_VV_66E1-BURST",
+      "ref_date": "2025-10-23",
+      "sec_date": "2025-11-28",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "58242030-3aac-4dc4-ac0e-2fce67883fa2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251104T083315_VV_790C-BURST",
+      "sec_granule": "S1_300920_IW1_20251116T083315_VV_9228-BURST",
+      "ref_date": "2025-11-04",
+      "sec_date": "2025-11-16",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "a8f1dac6-0655-4e05-b65e-7a74a64f00a3",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251104T083315_VV_790C-BURST",
+      "sec_granule": "S1_300920_IW1_20251128T083314_VV_66E1-BURST",
+      "ref_date": "2025-11-04",
+      "sec_date": "2025-11-28",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "aa441920-832b-4b39-b73e-589db8c1c96e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251104T083315_VV_790C-BURST",
+      "sec_granule": "S1_300920_IW1_20251210T083314_VV_1112-BURST",
+      "ref_date": "2025-11-04",
+      "sec_date": "2025-12-10",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "3a7a6b31-2e10-4e05-9191-1f980cd888a7",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251116T083315_VV_9228-BURST",
+      "sec_granule": "S1_300920_IW1_20251128T083314_VV_66E1-BURST",
+      "ref_date": "2025-11-16",
+      "sec_date": "2025-11-28",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "19058c84-3645-41f1-99ed-ddfd200abdd1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251116T083315_VV_9228-BURST",
+      "sec_granule": "S1_300920_IW1_20251210T083314_VV_1112-BURST",
+      "ref_date": "2025-11-16",
+      "sec_date": "2025-12-10",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "a38ce7d9-d0f1-4205-b2fc-917368b7c4ec",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251116T083315_VV_9228-BURST",
+      "sec_granule": "S1_300920_IW1_20251222T083313_VV_5149-BURST",
+      "ref_date": "2025-11-16",
+      "sec_date": "2025-12-22",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "aea02b55-25e3-4b08-a544-a959b7b113a1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251128T083314_VV_66E1-BURST",
+      "sec_granule": "S1_300920_IW1_20251210T083314_VV_1112-BURST",
+      "ref_date": "2025-11-28",
+      "sec_date": "2025-12-10",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "46d33a96-3b03-4305-8292-58ff5225352c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251128T083314_VV_66E1-BURST",
+      "sec_granule": "S1_300920_IW1_20251222T083313_VV_5149-BURST",
+      "ref_date": "2025-11-28",
+      "sec_date": "2025-12-22",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "c4ac4714-bf91-4e04-9d98-53f33d1a974f",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251128T083314_VV_66E1-BURST",
+      "sec_granule": "S1_300920_IW1_20260103T083312_VV_09A3-BURST",
+      "ref_date": "2025-11-28",
+      "sec_date": "2026-01-03",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "2646f321-e24b-4876-a539-75c8019ba861",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251210T083314_VV_1112-BURST",
+      "sec_granule": "S1_300920_IW1_20251222T083313_VV_5149-BURST",
+      "ref_date": "2025-12-10",
+      "sec_date": "2025-12-22",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "83e04205-6856-455b-9885-8bcebfcc0434",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251210T083314_VV_1112-BURST",
+      "sec_granule": "S1_300920_IW1_20260103T083312_VV_09A3-BURST",
+      "ref_date": "2025-12-10",
+      "sec_date": "2026-01-03",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "9332ebe5-3fa0-45fd-b8f4-bb5785e0d9a1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251210T083314_VV_1112-BURST",
+      "sec_granule": "S1_300920_IW1_20260115T083312_VV_5AB4-BURST",
+      "ref_date": "2025-12-10",
+      "sec_date": "2026-01-15",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "05a94a99-68dc-414e-9177-2d1ad509e6cc",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251222T083313_VV_5149-BURST",
+      "sec_granule": "S1_300920_IW1_20260103T083312_VV_09A3-BURST",
+      "ref_date": "2025-12-22",
+      "sec_date": "2026-01-03",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "bc486d2a-e932-4d32-8e94-431347f8f2a2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251222T083313_VV_5149-BURST",
+      "sec_granule": "S1_300920_IW1_20260115T083312_VV_5AB4-BURST",
+      "ref_date": "2025-12-22",
+      "sec_date": "2026-01-15",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "a0d98230-0589-46dd-a3bd-0d5b2cb8ede3",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20251222T083313_VV_5149-BURST",
+      "sec_granule": "S1_300920_IW1_20260127T083311_VV_7AB6-BURST",
+      "ref_date": "2025-12-22",
+      "sec_date": "2026-01-27",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "4ec28b38-2341-4514-84b5-703f4f4e91db",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260103T083312_VV_09A3-BURST",
+      "sec_granule": "S1_300920_IW1_20260115T083312_VV_5AB4-BURST",
+      "ref_date": "2026-01-03",
+      "sec_date": "2026-01-15",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "52e3679b-3ef3-4752-938d-62a5e2b7a905",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260103T083312_VV_09A3-BURST",
+      "sec_granule": "S1_300920_IW1_20260127T083311_VV_7AB6-BURST",
+      "ref_date": "2026-01-03",
+      "sec_date": "2026-01-27",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "aa36cb46-8076-4d1d-aba1-bcb55fd5c872",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260103T083312_VV_09A3-BURST",
+      "sec_granule": "S1_300920_IW1_20260208T083311_VV_87C6-BURST",
+      "ref_date": "2026-01-03",
+      "sec_date": "2026-02-08",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "9caf2d95-a486-40bb-a0d1-d62a6ae3302a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260115T083312_VV_5AB4-BURST",
+      "sec_granule": "S1_300920_IW1_20260127T083311_VV_7AB6-BURST",
+      "ref_date": "2026-01-15",
+      "sec_date": "2026-01-27",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "aa715183-8ea7-4c0c-8992-f0f88b29dbe8",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260115T083312_VV_5AB4-BURST",
+      "sec_granule": "S1_300920_IW1_20260208T083311_VV_87C6-BURST",
+      "ref_date": "2026-01-15",
+      "sec_date": "2026-02-08",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "5e9c6c52-ccfa-4d46-9a19-b6612b4a02b5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260115T083312_VV_5AB4-BURST",
+      "sec_granule": "S1_300920_IW1_20260220T083311_VV_93CB-BURST",
+      "ref_date": "2026-01-15",
+      "sec_date": "2026-02-20",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "0eb807fd-e0c6-48a0-aae8-ea4f4e0ad68a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260127T083311_VV_7AB6-BURST",
+      "sec_granule": "S1_300920_IW1_20260208T083311_VV_87C6-BURST",
+      "ref_date": "2026-01-27",
+      "sec_date": "2026-02-08",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "97b3a291-faba-4ae5-9364-bde972923ea0",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260127T083311_VV_7AB6-BURST",
+      "sec_granule": "S1_300920_IW1_20260220T083311_VV_93CB-BURST",
+      "ref_date": "2026-01-27",
+      "sec_date": "2026-02-20",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "f473deea-f5fa-4515-8cf3-4dea39c00006",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260127T083311_VV_7AB6-BURST",
+      "sec_granule": "S1_300920_IW1_20260304T083311_VV_3AB3-BURST",
+      "ref_date": "2026-01-27",
+      "sec_date": "2026-03-04",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "b0661b1f-8450-4012-91bb-bf3431024be6",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260208T083311_VV_87C6-BURST",
+      "sec_granule": "S1_300920_IW1_20260220T083311_VV_93CB-BURST",
+      "ref_date": "2026-02-08",
+      "sec_date": "2026-02-20",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "00031682-91d8-49a9-aa9c-cc0a442e3ca1",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260208T083311_VV_87C6-BURST",
+      "sec_granule": "S1_300920_IW1_20260304T083311_VV_3AB3-BURST",
+      "ref_date": "2026-02-08",
+      "sec_date": "2026-03-04",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "858fe789-505b-4c5a-9f6b-96acc7055f87",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260208T083311_VV_87C6-BURST",
+      "sec_granule": "S1_300920_IW1_20260316T083311_VV_BBDA-BURST",
+      "ref_date": "2026-02-08",
+      "sec_date": "2026-03-16",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "fcad6387-2e30-46c1-bc28-0d0f58fb5e91",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260220T083311_VV_93CB-BURST",
+      "sec_granule": "S1_300920_IW1_20260304T083311_VV_3AB3-BURST",
+      "ref_date": "2026-02-20",
+      "sec_date": "2026-03-04",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "75fd7ddc-9863-49fa-90b4-c639d38dda82",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260220T083311_VV_93CB-BURST",
+      "sec_granule": "S1_300920_IW1_20260316T083311_VV_BBDA-BURST",
+      "ref_date": "2026-02-20",
+      "sec_date": "2026-03-16",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "253599f1-d365-438a-b476-a6ed7b035cf2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260220T083311_VV_93CB-BURST",
+      "sec_granule": "S1_300920_IW1_20260328T083311_VV_E55D-BURST",
+      "ref_date": "2026-02-20",
+      "sec_date": "2026-03-28",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "baab367b-fb76-4cb1-8f10-60a941c72e93",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260304T083311_VV_3AB3-BURST",
+      "sec_granule": "S1_300920_IW1_20260316T083311_VV_BBDA-BURST",
+      "ref_date": "2026-03-04",
+      "sec_date": "2026-03-16",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "b3d273c6-9607-44c7-968b-5d9e391d3d40",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260304T083311_VV_3AB3-BURST",
+      "sec_granule": "S1_300920_IW1_20260328T083311_VV_E55D-BURST",
+      "ref_date": "2026-03-04",
+      "sec_date": "2026-03-28",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "7994621b-7778-4b6d-a4ad-c06a76d40c83",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260304T083311_VV_3AB3-BURST",
+      "sec_granule": "S1_300920_IW1_20260409T083312_VV_81E9-BURST",
+      "ref_date": "2026-03-04",
+      "sec_date": "2026-04-09",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "0c5d5745-8b65-47e6-be9b-e1b5c9578075",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260316T083311_VV_BBDA-BURST",
+      "sec_granule": "S1_300920_IW1_20260328T083311_VV_E55D-BURST",
+      "ref_date": "2026-03-16",
+      "sec_date": "2026-03-28",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "ab278451-355b-40fe-9314-eca23239567c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260316T083311_VV_BBDA-BURST",
+      "sec_granule": "S1_300920_IW1_20260409T083312_VV_81E9-BURST",
+      "ref_date": "2026-03-16",
+      "sec_date": "2026-04-09",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "c4854427-7299-4f73-905f-94f96bd825e2",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260316T083311_VV_BBDA-BURST",
+      "sec_granule": "S1_300920_IW1_20260421T083313_VV_5FA5-BURST",
+      "ref_date": "2026-03-16",
+      "sec_date": "2026-04-21",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "836f27ec-d230-4b20-8a09-d271237d7812",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260328T083311_VV_E55D-BURST",
+      "sec_granule": "S1_300920_IW1_20260409T083312_VV_81E9-BURST",
+      "ref_date": "2026-03-28",
+      "sec_date": "2026-04-09",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "93528671-2805-4212-9dbc-70f558a2f173",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260328T083311_VV_E55D-BURST",
+      "sec_granule": "S1_300920_IW1_20260421T083313_VV_5FA5-BURST",
+      "ref_date": "2026-03-28",
+      "sec_date": "2026-04-21",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "cbe4c7b9-1c98-4e5a-a06d-36c3df1c6636",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260328T083311_VV_E55D-BURST",
+      "sec_granule": "S1_300920_IW1_20260422T083323_VV_5DAC-BURST",
+      "ref_date": "2026-03-28",
+      "sec_date": "2026-04-22",
+      "temporal_baseline_days": 25
+    },
+    {
+      "job_id": "3bfdc605-5c2a-4d52-8a01-f6becb558d8b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260409T083312_VV_81E9-BURST",
+      "sec_granule": "S1_300920_IW1_20260421T083313_VV_5FA5-BURST",
+      "ref_date": "2026-04-09",
+      "sec_date": "2026-04-21",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "ac820098-b50b-46be-a67c-647e8b88b212",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260409T083312_VV_81E9-BURST",
+      "sec_granule": "S1_300920_IW1_20260422T083323_VV_5DAC-BURST",
+      "ref_date": "2026-04-09",
+      "sec_date": "2026-04-22",
+      "temporal_baseline_days": 13
+    },
+    {
+      "job_id": "510b5447-457f-41d4-a99c-9fb211401df6",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260409T083312_VV_81E9-BURST",
+      "sec_granule": "S1_300920_IW1_20260503T083313_VV_A666-BURST",
+      "ref_date": "2026-04-09",
+      "sec_date": "2026-05-03",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "04ca2d67-037b-49aa-924b-b4cedc729db7",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260421T083313_VV_5FA5-BURST",
+      "sec_granule": "S1_300920_IW1_20260503T083313_VV_A666-BURST",
+      "ref_date": "2026-04-21",
+      "sec_date": "2026-05-03",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "b08be406-bf66-442d-9665-7e5a3fc7e08e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260421T083313_VV_5FA5-BURST",
+      "sec_granule": "S1_300920_IW1_20260504T083323_VV_A867-BURST",
+      "ref_date": "2026-04-21",
+      "sec_date": "2026-05-04",
+      "temporal_baseline_days": 13
+    },
+    {
+      "job_id": "1decc8ae-a1a6-431b-96eb-0462180c46cb",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260422T083323_VV_5DAC-BURST",
+      "sec_granule": "S1_300920_IW1_20260503T083313_VV_A666-BURST",
+      "ref_date": "2026-04-22",
+      "sec_date": "2026-05-03",
+      "temporal_baseline_days": 10
+    },
+    {
+      "job_id": "b29088ca-0cd6-42a2-950e-54ed0257c36d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260422T083323_VV_5DAC-BURST",
+      "sec_granule": "S1_300920_IW1_20260504T083323_VV_A867-BURST",
+      "ref_date": "2026-04-22",
+      "sec_date": "2026-05-04",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "8ed676d6-2d1e-49d9-aff6-9c50bbe6eda3",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260422T083323_VV_5DAC-BURST",
+      "sec_granule": "S1_300920_IW1_20260515T083314_VV_6583-BURST",
+      "ref_date": "2026-04-22",
+      "sec_date": "2026-05-15",
+      "temporal_baseline_days": 22
+    },
+    {
+      "job_id": "1784e9c6-a826-44d3-a16b-c12c3d91a2ff",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260503T083313_VV_A666-BURST",
+      "sec_granule": "S1_300920_IW1_20260515T083314_VV_6583-BURST",
+      "ref_date": "2026-05-03",
+      "sec_date": "2026-05-15",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "338434af-d5e6-41d3-944f-d975b1841252",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260503T083313_VV_A666-BURST",
+      "sec_granule": "S1_300920_IW1_20260516T083324_VV_2F7E-BURST",
+      "ref_date": "2026-05-03",
+      "sec_date": "2026-05-16",
+      "temporal_baseline_days": 13
+    },
+    {
+      "job_id": "c03faf59-4bc5-4ab2-887d-93c21e2985dd",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260504T083323_VV_A867-BURST",
+      "sec_granule": "S1_300920_IW1_20260515T083314_VV_6583-BURST",
+      "ref_date": "2026-05-04",
+      "sec_date": "2026-05-15",
+      "temporal_baseline_days": 10
+    },
+    {
+      "job_id": "f4d4d70d-e810-4dc7-979d-8c2cc096b9ef",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260504T083323_VV_A867-BURST",
+      "sec_granule": "S1_300920_IW1_20260516T083324_VV_2F7E-BURST",
+      "ref_date": "2026-05-04",
+      "sec_date": "2026-05-16",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "e9781ef6-abec-46a8-a75b-0b817da18c88",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260504T083323_VV_A867-BURST",
+      "sec_granule": "S1_300920_IW1_20260527T083315_VV_9608-BURST",
+      "ref_date": "2026-05-04",
+      "sec_date": "2026-05-27",
+      "temporal_baseline_days": 22
+    },
+    {
+      "job_id": "90f0fb81-fe6e-4c06-ab29-6ecf5d353965",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260515T083314_VV_6583-BURST",
+      "sec_granule": "S1_300920_IW1_20260527T083315_VV_9608-BURST",
+      "ref_date": "2026-05-15",
+      "sec_date": "2026-05-27",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "a1ee37bb-d0d8-4d81-953a-dbb488633cdb",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260515T083314_VV_6583-BURST",
+      "sec_granule": "S1_300920_IW1_20260528T083325_VV_5682-BURST",
+      "ref_date": "2026-05-15",
+      "sec_date": "2026-05-28",
+      "temporal_baseline_days": 13
+    },
+    {
+      "job_id": "22310ffb-7bb2-4983-a6ad-784baff98f85",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260516T083324_VV_2F7E-BURST",
+      "sec_granule": "S1_300920_IW1_20260527T083315_VV_9608-BURST",
+      "ref_date": "2026-05-16",
+      "sec_date": "2026-05-27",
+      "temporal_baseline_days": 10
+    },
+    {
+      "job_id": "f2d8c82c-ba79-4f74-b0ca-159cd776838f",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260516T083324_VV_2F7E-BURST",
+      "sec_granule": "S1_300920_IW1_20260528T083325_VV_5682-BURST",
+      "ref_date": "2026-05-16",
+      "sec_date": "2026-05-28",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "8d165dde-e82a-40ea-b3a9-db0df9f1767d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260516T083324_VV_2F7E-BURST",
+      "sec_granule": "S1_300920_IW1_20260608T083315_VV_8AFD-BURST",
+      "ref_date": "2026-05-16",
+      "sec_date": "2026-06-08",
+      "temporal_baseline_days": 22
+    },
+    {
+      "job_id": "9b684e55-0399-4cd0-bd29-bc18edd79e29",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260527T083315_VV_9608-BURST",
+      "sec_granule": "S1_300920_IW1_20260608T083315_VV_8AFD-BURST",
+      "ref_date": "2026-05-27",
+      "sec_date": "2026-06-08",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "7a714598-68af-4d2f-a7a5-10eb34b3fb6c",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260527T083315_VV_9608-BURST",
+      "sec_granule": "S1_300920_IW1_20260609T083325_VV_34E4-BURST",
+      "ref_date": "2026-05-27",
+      "sec_date": "2026-06-09",
+      "temporal_baseline_days": 13
+    },
+    {
+      "job_id": "7919d8d1-9478-4084-b116-6cdff59a0a60",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260528T083325_VV_5682-BURST",
+      "sec_granule": "S1_300920_IW1_20260608T083315_VV_8AFD-BURST",
+      "ref_date": "2026-05-28",
+      "sec_date": "2026-06-08",
+      "temporal_baseline_days": 10
+    },
+    {
+      "job_id": "014d5c3e-ee5f-44b1-8929-89edf3b644b5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260528T083325_VV_5682-BURST",
+      "sec_granule": "S1_300920_IW1_20260609T083325_VV_34E4-BURST",
+      "ref_date": "2026-05-28",
+      "sec_date": "2026-06-09",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "5dc3bdc6-c18a-4a4e-9cb7-dfa0322d79a6",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260528T083325_VV_5682-BURST",
+      "sec_granule": "S1_300920_IW1_20260621T083326_VV_9F7B-BURST",
+      "ref_date": "2026-05-28",
+      "sec_date": "2026-06-21",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "6ccf620a-164a-42c4-8be8-93ff77c73149",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260608T083315_VV_8AFD-BURST",
+      "sec_granule": "S1_300920_IW1_20260621T083326_VV_9F7B-BURST",
+      "ref_date": "2026-06-08",
+      "sec_date": "2026-06-21",
+      "temporal_baseline_days": 13
+    },
+    {
+      "job_id": "0527b823-8172-4803-9654-733184d6b649",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260608T083315_VV_8AFD-BURST",
+      "sec_granule": "S1_300920_IW1_20260627T083313_VV_12FE-BURST",
+      "ref_date": "2026-06-08",
+      "sec_date": "2026-06-27",
+      "temporal_baseline_days": 18
+    },
+    {
+      "job_id": "6e9ca972-69c4-41d9-b0a5-d10aa271dd9e",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260609T083325_VV_34E4-BURST",
+      "sec_granule": "S1_300920_IW1_20260621T083326_VV_9F7B-BURST",
+      "ref_date": "2026-06-09",
+      "sec_date": "2026-06-21",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "ac0f461b-be1c-4a18-9311-bd2c84cc0d4f",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260609T083325_VV_34E4-BURST",
+      "sec_granule": "S1_300920_IW1_20260627T083313_VV_12FE-BURST",
+      "ref_date": "2026-06-09",
+      "sec_date": "2026-06-27",
+      "temporal_baseline_days": 17
+    },
+    {
+      "job_id": "10ba9385-9290-4566-a59f-91007935938d",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260609T083325_VV_34E4-BURST",
+      "sec_granule": "S1_300920_IW1_20260709T083314_VV_531B-BURST",
+      "ref_date": "2026-06-09",
+      "sec_date": "2026-07-09",
+      "temporal_baseline_days": 29
+    },
+    {
+      "job_id": "ad20ee72-9357-44fa-8db3-7557aea7fc65",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260621T083326_VV_9F7B-BURST",
+      "sec_granule": "S1_300920_IW1_20260709T083314_VV_531B-BURST",
+      "ref_date": "2026-06-21",
+      "sec_date": "2026-07-09",
+      "temporal_baseline_days": 17
+    },
+    {
+      "job_id": "ccd14d06-b4c0-4bee-95dc-b88213272e7b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260621T083326_VV_9F7B-BURST",
+      "sec_granule": "S1_300920_IW1_20260721T083315_VV_AFE0-BURST",
+      "ref_date": "2026-06-21",
+      "sec_date": "2026-07-21",
+      "temporal_baseline_days": 29
+    },
+    {
+      "job_id": "cea32221-3f56-48ee-9d82-260fd1818c4a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260627T083313_VV_12FE-BURST",
+      "sec_granule": "S1_300920_IW1_20260709T083314_VV_531B-BURST",
+      "ref_date": "2026-06-27",
+      "sec_date": "2026-07-09",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "b4c972ee-5905-4a2a-8615-aa2181cbdbf8",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260627T083313_VV_12FE-BURST",
+      "sec_granule": "S1_300920_IW1_20260721T083315_VV_AFE0-BURST",
+      "ref_date": "2026-06-27",
+      "sec_date": "2026-07-21",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "09ada8dc-f822-486a-bbf4-770c86659a1a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260627T083313_VV_12FE-BURST",
+      "sec_granule": "S1_300920_IW1_20260802T083316_VV_2816-BURST",
+      "ref_date": "2026-06-27",
+      "sec_date": "2026-08-02",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "07ee8b76-07ab-40ee-9fcc-1dd17805abad",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260709T083314_VV_531B-BURST",
+      "sec_granule": "S1_300920_IW1_20260721T083315_VV_AFE0-BURST",
+      "ref_date": "2026-07-09",
+      "sec_date": "2026-07-21",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "c9b03288-ec56-4293-9f4c-815b5007d402",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260709T083314_VV_531B-BURST",
+      "sec_granule": "S1_300920_IW1_20260802T083316_VV_2816-BURST",
+      "ref_date": "2026-07-09",
+      "sec_date": "2026-08-02",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "c9ffbc24-f723-46bb-b4e3-016d7fc4cef5",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260709T083314_VV_531B-BURST",
+      "sec_granule": "S1_300920_IW1_20260814T083316_VV_9ACB-BURST",
+      "ref_date": "2026-07-09",
+      "sec_date": "2026-08-14",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "609a9f22-ec41-46c8-8405-dfc42cf6ef76",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260721T083315_VV_AFE0-BURST",
+      "sec_granule": "S1_300920_IW1_20260802T083316_VV_2816-BURST",
+      "ref_date": "2026-07-21",
+      "sec_date": "2026-08-02",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "0c52e95b-2bdf-44cc-b17d-9958fcd41716",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260721T083315_VV_AFE0-BURST",
+      "sec_granule": "S1_300920_IW1_20260814T083316_VV_9ACB-BURST",
+      "ref_date": "2026-07-21",
+      "sec_date": "2026-08-14",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "9e7457ee-7ce9-4960-82c5-66395b0a3093",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260721T083315_VV_AFE0-BURST",
+      "sec_granule": "S1_300920_IW1_20260826T083317_VV_9D58-BURST",
+      "ref_date": "2026-07-21",
+      "sec_date": "2026-08-26",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "ceaf0606-7886-4ed6-8f67-6d2f6c2edb99",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260802T083316_VV_2816-BURST",
+      "sec_granule": "S1_300920_IW1_20260814T083316_VV_9ACB-BURST",
+      "ref_date": "2026-08-02",
+      "sec_date": "2026-08-14",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "eab19fba-9793-41be-bac6-1e7aafd8b5d9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260802T083316_VV_2816-BURST",
+      "sec_granule": "S1_300920_IW1_20260826T083317_VV_9D58-BURST",
+      "ref_date": "2026-08-02",
+      "sec_date": "2026-08-26",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "fb1e812b-8f61-4e9a-ab3f-44d695d65ef9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260802T083316_VV_2816-BURST",
+      "sec_granule": "S1_300920_IW1_20260907T083317_VV_87CC-BURST",
+      "ref_date": "2026-08-02",
+      "sec_date": "2026-09-07",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "26370d5b-822a-4f67-aa64-7e410abb16a0",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260814T083316_VV_9ACB-BURST",
+      "sec_granule": "S1_300920_IW1_20260826T083317_VV_9D58-BURST",
+      "ref_date": "2026-08-14",
+      "sec_date": "2026-08-26",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "4789dc37-9304-43f8-bcbf-0ba51fe50f99",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260814T083316_VV_9ACB-BURST",
+      "sec_granule": "S1_300920_IW1_20260907T083317_VV_87CC-BURST",
+      "ref_date": "2026-08-14",
+      "sec_date": "2026-09-07",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "fda83879-c549-4ebc-8e13-1d0b22cebfd9",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260814T083316_VV_9ACB-BURST",
+      "sec_granule": "S1_300920_IW1_20260919T083317_VV_4B89-BURST",
+      "ref_date": "2026-08-14",
+      "sec_date": "2026-09-19",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "83632249-cfa2-4b80-8a05-cb8a1f64655b",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260826T083317_VV_9D58-BURST",
+      "sec_granule": "S1_300920_IW1_20260907T083317_VV_87CC-BURST",
+      "ref_date": "2026-08-26",
+      "sec_date": "2026-09-07",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "a7202758-97bb-4745-88e5-9faa431209dd",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260826T083317_VV_9D58-BURST",
+      "sec_granule": "S1_300920_IW1_20260919T083317_VV_4B89-BURST",
+      "ref_date": "2026-08-26",
+      "sec_date": "2026-09-19",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "09554d2c-4eb5-4534-b9b6-206a99c2be03",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260826T083317_VV_9D58-BURST",
+      "sec_granule": "S1_300920_IW1_20261001T083318_VV_A8BF-BURST",
+      "ref_date": "2026-08-26",
+      "sec_date": "2026-10-01",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "e4c863f6-104e-4835-9e08-e7ea2a66de42",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260907T083317_VV_87CC-BURST",
+      "sec_granule": "S1_300920_IW1_20260919T083317_VV_4B89-BURST",
+      "ref_date": "2026-09-07",
+      "sec_date": "2026-09-19",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "4b6b5b38-e602-443d-a956-86833ac1247f",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260907T083317_VV_87CC-BURST",
+      "sec_granule": "S1_300920_IW1_20261001T083318_VV_A8BF-BURST",
+      "ref_date": "2026-09-07",
+      "sec_date": "2026-10-01",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "88f2dbbe-3c42-422f-b998-76410f46f68a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260907T083317_VV_87CC-BURST",
+      "sec_granule": "S1_300920_IW1_20261013T083318_VV_3F4C-BURST",
+      "ref_date": "2026-09-07",
+      "sec_date": "2026-10-13",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "8afba400-5876-40e0-818a-b2eefcc4b96a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260919T083317_VV_4B89-BURST",
+      "sec_granule": "S1_300920_IW1_20261001T083318_VV_A8BF-BURST",
+      "ref_date": "2026-09-19",
+      "sec_date": "2026-10-01",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "b0a8ac1c-b7ab-4783-8036-48124dbb7b14",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260919T083317_VV_4B89-BURST",
+      "sec_granule": "S1_300920_IW1_20261013T083318_VV_3F4C-BURST",
+      "ref_date": "2026-09-19",
+      "sec_date": "2026-10-13",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "00860ec3-c119-4b31-9b0d-5b47a6a97971",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20260919T083317_VV_4B89-BURST",
+      "sec_granule": "S1_300920_IW1_20261025T083317_VV_4797-BURST",
+      "ref_date": "2026-09-19",
+      "sec_date": "2026-10-25",
+      "temporal_baseline_days": 36
+    },
+    {
+      "job_id": "d05b5a69-5e75-47c5-a117-819762543289",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261001T083318_VV_A8BF-BURST",
+      "sec_granule": "S1_300920_IW1_20261013T083318_VV_3F4C-BURST",
+      "ref_date": "2026-10-01",
+      "sec_date": "2026-10-13",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "0ea3d9d5-9467-4960-989d-5ff0d92d63a8",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261001T083318_VV_A8BF-BURST",
+      "sec_granule": "S1_300920_IW1_20261025T083317_VV_4797-BURST",
+      "ref_date": "2026-10-01",
+      "sec_date": "2026-10-25",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "e0055b81-2fe8-478e-b2c6-4c5c62a51235",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261001T083318_VV_A8BF-BURST",
+      "sec_granule": "S1_300920_IW1_20261106T083317_VV_133E-BURST",
+      "ref_date": "2026-10-01",
+      "sec_date": "2026-11-06",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "eea1c6c9-0964-46d8-b004-71510ba71f44",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261013T083318_VV_3F4C-BURST",
+      "sec_granule": "S1_300920_IW1_20261025T083317_VV_4797-BURST",
+      "ref_date": "2026-10-13",
+      "sec_date": "2026-10-25",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "2f2a48a7-4df0-4d79-8f0e-b59d27770b79",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261013T083318_VV_3F4C-BURST",
+      "sec_granule": "S1_300920_IW1_20261106T083317_VV_133E-BURST",
+      "ref_date": "2026-10-13",
+      "sec_date": "2026-11-06",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "2bad89ad-05ed-420c-a485-a7d2647c31e7",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261013T083318_VV_3F4C-BURST",
+      "sec_granule": "S1_300920_IW1_20261118T083317_VV_5D90-BURST",
+      "ref_date": "2026-10-13",
+      "sec_date": "2026-11-18",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "442f88fa-de0e-4c28-8e45-bb5c47165ee8",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261025T083317_VV_4797-BURST",
+      "sec_granule": "S1_300920_IW1_20261106T083317_VV_133E-BURST",
+      "ref_date": "2026-10-25",
+      "sec_date": "2026-11-06",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "53dfde48-55cd-4dda-82ef-16bb6115b113",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261025T083317_VV_4797-BURST",
+      "sec_granule": "S1_300920_IW1_20261118T083317_VV_5D90-BURST",
+      "ref_date": "2026-10-25",
+      "sec_date": "2026-11-18",
+      "temporal_baseline_days": 24
+    },
+    {
+      "job_id": "bc83e8d0-d1d6-4df8-84a2-ffd562e25680",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261025T083317_VV_4797-BURST",
+      "sec_granule": "S1_300920_IW1_20261130T083316_VV_9BB9-BURST",
+      "ref_date": "2026-10-25",
+      "sec_date": "2026-11-30",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "7efd7ec9-6c31-419e-9b11-ab003ccc7097",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261106T083317_VV_133E-BURST",
+      "sec_granule": "S1_300920_IW1_20261118T083317_VV_5D90-BURST",
+      "ref_date": "2026-11-06",
+      "sec_date": "2026-11-18",
+      "temporal_baseline_days": 12
+    },
+    {
+      "job_id": "3528d71d-5190-4c8b-980b-d67db19f6886",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261106T083317_VV_133E-BURST",
+      "sec_granule": "S1_300920_IW1_20261130T083316_VV_9BB9-BURST",
+      "ref_date": "2026-11-06",
+      "sec_date": "2026-11-30",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "fc71eba5-6cb1-44dd-bcad-fc5e19863173",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261106T083317_VV_133E-BURST",
+      "sec_granule": "S1_300920_IW1_20261212T083316_VV_FF47-BURST",
+      "ref_date": "2026-11-06",
+      "sec_date": "2026-12-12",
+      "temporal_baseline_days": 35
+    },
+    {
+      "job_id": "2901c154-6bcb-42c8-9d83-653fb183764a",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261118T083317_VV_5D90-BURST",
+      "sec_granule": "S1_300920_IW1_20261130T083316_VV_9BB9-BURST",
+      "ref_date": "2026-11-18",
+      "sec_date": "2026-11-30",
+      "temporal_baseline_days": 11
+    },
+    {
+      "job_id": "5e18438f-344a-4889-8760-30dd4d56bfd3",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261118T083317_VV_5D90-BURST",
+      "sec_granule": "S1_300920_IW1_20261212T083316_VV_FF47-BURST",
+      "ref_date": "2026-11-18",
+      "sec_date": "2026-12-12",
+      "temporal_baseline_days": 23
+    },
+    {
+      "job_id": "472a412f-721b-4124-94dd-76c3283d5175",
+      "job_name": "geosentry_kujukuri_cluster12_p141_20261218_2208",
+      "burst_id": "141_300920_IW1",
+      "ref_granule": "S1_300920_IW1_20261130T083316_VV_9BB9-BURST",
+      "sec_granule": "S1_300920_IW1_20261212T083316_VV_FF47-BURST",
+      "ref_date": "2026-11-30",
+      "sec_date": "2026-12-12",
+      "temporal_baseline_days": 12
     }
+  ],
+  "job_names": [
+    "geosentry_kujukuri_cluster12_p141_20261218_2208"
   ]
 }
