@@ -3,6 +3,7 @@ name: GeoSentry Auto Submit (All 3 Clusters)
 on:
   schedule:
     - cron: '0 0 1 1,5,9 *'   
+  workflow_dispatch:
 
 permissions:
   contents: write
