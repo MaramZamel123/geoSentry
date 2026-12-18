@@ -87,4 +87,4 @@ jobs:
           git add data/processed/*/ps_points_*.csv data/processed/*/ps_points_*.geojson || true
           git diff --staged --quiet || git commit -m "chore: auto-update GeoSentry MintPy & building outputs"
           git push
-```[cite: 2]
+
