@@ -1,25 +1,27 @@
 """Automated incremental GeoSentry pipeline for ALL Kujukuri clusters (7, 12, 14).
 
-Deletes .zip files automatically right after extraction, while keeping extracted GeoTIFFs
-so MintPy (02c) can always maintain a continuous time series from 2015 onward.
+Crops HyP3 GeoTIFFs on the fly during extraction and deletes .zip files immediately
+to save ~98.8% disk space (~300 MB total for all 3 clusters instead of ~25 GB),
+so MintPy (02c) can maintain a continuous time series from 2015 onward on GitHub Actions.
 
 Usage:
-  1. Preview new pairs for ALL 3 clusters (dry run):
+1. Preview new pairs for ALL 3 clusters (dry run):
        python -m scripts.run_automation_pipeline --roi all --mode submit --dry-run
 
-  2. Submit new HyP3 jobs for ALL 3 clusters:
+2. Submit new HyP3 jobs for ALL 3 clusters:
        python -m scripts.run_automation_pipeline --roi all --mode submit
 
-  3. Download finished jobs (auto-deletes .zip), then run 02c -> 03a -> 03b for ALL 3 clusters:
+3. Download finished jobs (auto-crop & delete .zip), then run 02c -> 03a -> 03b for ALL 3 clusters:
        python -m scripts.run_automation_pipeline --roi all --mode process
 
-  4. Run a single cluster (if needed):
+4. Run a single cluster (if needed):
        python -m scripts.run_automation_pipeline --roi kujukuri_cluster14 --mode submit --dry-run
 """
 
 import argparse
 import importlib
 import json
+import math
 import zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,7 +29,11 @@ from pathlib import Path
 import asf_search as asf
 import geopandas as gpd
 import hyp3_sdk as sdk
+import numpy as np
 import pandas as pd
+import rasterio
+from pyproj import Transformer
+from rasterio.windows import from_bounds
 from shapely.geometry import box, shape
 
 from scripts.config import CRS_WGS84, DATA_PROCESSED, ROIS
@@ -77,6 +83,90 @@ def load_manifest(manifest_path: Path) -> dict:
 def get_existing_pairs(manifest: dict) -> set[tuple[str, str]]:
     jobs = manifest.get("jobs", manifest.get("pairs", []))
     return {(j["ref_date"], j["sec_date"]) for j in jobs}
+
+
+def extract_and_crop_hyp3_zip(
+    zip_path: Path,
+    extract_dir: Path,
+    roi_bbox_wgs84: tuple[float, float, float, float],
+    crop_buffer_deg: float = 0.045,
+) -> Path:
+    """Extract only MintPy-required files from a HyP3 .zip and crop GeoTIFFs in-place.
+
+    Keeps crop_buffer_deg (0.045 deg) slightly wider than 02c_run_mintpy.py's
+    context_buffer_deg (0.03 deg) and snaps to the native UTM pixel grid so every
+    pair aligns identically while saving ~98.8% disk space.
+    """
+    product_folder = extract_dir / zip_path.stem
+    product_folder.mkdir(parents=True, exist_ok=True)
+
+    # MintPy reads geometry files (_dem, _lv_theta, _lv_phi, _water_mask) from index [0] only
+    has_existing_geom = any(extract_dir.glob("*/*_dem.tif"))
+    required_ifg_suffixes = ("_unw_phase.tif", "_corr.tif")
+    geom_suffixes = ("_dem.tif", "_lv_theta.tif", "_lv_phi.tif", "_water_mask.tif")
+
+    west, south, east, north = roi_bbox_wgs84
+    lon_min, lat_min = west - crop_buffer_deg, south - crop_buffer_deg
+    lon_max, lat_max = east + crop_buffer_deg, north + crop_buffer_deg
+    temp_tif = product_folder / "_tmp_extract.tif"
+
+    with zipfile.ZipFile(zip_path, "r") as zf:
+        for member in zf.infolist():
+            if member.is_dir():
+                continue
+            fname = Path(member.filename).name
+
+            # 1. Keep the HyP3 product metadata .txt file (~1 KB) required by prep_hyp3
+            if fname.endswith(".txt") and not fname.endswith(".README.md.txt"):
+                (product_folder / fname).write_bytes(zf.read(member))
+                continue
+
+            # 2. Skip unused rasters (_amp, _wrapped_phase, _los_rdr, duplicate DEMs)
+            keep_tif = fname.endswith(required_ifg_suffixes) or (
+                not has_existing_geom and fname.endswith(geom_suffixes)
+            )
+            if not keep_tif:
+                continue
+
+            temp_tif.write_bytes(zf.read(member))
+            out_tif = product_folder / fname
+
+            with rasterio.open(temp_tif) as src:
+                transformer = Transformer.from_crs("EPSG:4326", src.crs, always_xy=True)
+                xs, ys = transformer.transform(
+                    [lon_min, lon_max, lon_min, lon_max],
+                    [lat_min, lat_min, lat_max, lat_max],
+                )
+                res_x, res_y = abs(src.transform.a), abs(src.transform.e)
+                origin_x, origin_y = src.transform.c, src.transform.f
+
+                # Snap crop bounds to exact native pixel grid coordinates
+                snap_min_x = origin_x + math.floor((min(xs) - origin_x) / res_x) * res_x
+                snap_max_x = origin_x + math.ceil((max(xs) - origin_x) / res_x) * res_x
+                snap_max_y = origin_y - math.floor((origin_y - max(ys)) / res_y) * res_y
+                snap_min_y = origin_y - math.ceil((origin_y - min(ys)) / res_y) * res_y
+
+                window = (
+                    from_bounds(snap_min_x, snap_min_y, snap_max_x, snap_max_y, src.transform)
+                    .round_offsets()
+                    .round_lengths()
+                )
+
+                fill_val = 0 if np.issubdtype(src.dtypes[0], np.integer) else np.nan
+                data = src.read(1, window=window, boundless=True, fill_value=fill_val)
+                profile = src.profile.copy()
+                profile.update(
+                    height=data.shape[0],
+                    width=data.shape[1],
+                    transform=src.window_transform(window),
+                    compress="deflate",
+                )
+                with rasterio.open(out_tif, "w", **profile) as dst:
+                    dst.write(data, 1)
+
+            temp_tif.unlink(missing_ok=True)
+
+    return product_folder
 
 
 def select_best_burst_incremental(
@@ -252,7 +342,7 @@ def mode_process(
     for d in (zip_dir, extract_dir, mintpy_dir):
         d.mkdir(parents=True, exist_ok=True)
 
-    # 1. Download finished jobs from the latest batch (no-wait) and delete .zip immediately
+    # 1. Download finished jobs from the latest batch, crop on the fly, and delete .zip immediately
     if not skip_download:
         if not manifest_path.exists():
             raise FileNotFoundError(f"Manifest not found: {manifest_path}")
@@ -278,19 +368,23 @@ def mode_process(
             print(f"[{roi_key}] Some jobs are still running on HyP3. Skipping for now.")
             return
 
+        downloaded_new = 0
         for job in succeeded:
             file_info = job.files[0]
             zip_path = zip_dir / file_info["filename"]
             target_folder = extract_dir / zip_path.stem
-            if target_folder.exists() and any(target_folder.glob("*.tif")):
+            if target_folder.exists() and any(target_folder.glob("*_unw_phase.tif")):
                 continue
             if not zip_path.exists():
                 job.download_files(location=zip_dir)
-            with zipfile.ZipFile(zip_path, "r") as zf:
-                zf.extractall(extract_dir)
-            # Delete .zip immediately after extraction to save disk space
+            extract_and_crop_hyp3_zip(zip_path, extract_dir, ROIS[roi_key]["bbox"])
             if zip_path.exists():
                 zip_path.unlink()
+            downloaded_new += 1
+
+        if downloaded_new == 0 and (out_dir / f"building_timeseries_{roi_key}.csv").exists():
+            print(f"[{roi_key}] Latest batch already processed. Skipping MintPy re-run.")
+            return
 
     # 2. Run MintPy (02c)
     print(f"[{roi_key}] Running Step 2C (MintPy)...")
