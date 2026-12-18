@@ -2,15 +2,55 @@ name: GeoSentry Auto Process (MintPy + Spatial Join)
 
 on:
   schedule:
-    # Runs at 06:00 UTC on days 2 and 3 of Jan, May, Sep (24h & 48h after pipeline.yml submits jobs)
-    - cron: '0 6 2,3 1,5,9 *'
+    # Checks every 2 hours on days 1-3 of Jan, May, Sep
+    - cron: '0 */2 1-3 1,5,9 *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
+  check-hyp3:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+      new_ids: ${{ steps.check.outputs.new_ids }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check if new HyP3 jobs finished
+        id: check
+        run: |
+          pip install -q hyp3_sdk
+          python -c "
+          import os, hyp3_sdk
+          from pathlib import Path
+
+          state_file = Path('data/processed/.last_processed_job_ids.txt')
+          already_processed = set()
+          if state_file.exists():
+              already_processed = {line.strip() for line in state_file.read_text().splitlines() if line.strip()}
+
+          hyp3 = hyp3_sdk.HyP3(username='${{ secrets.EARTHDATA_USER }}', password='${{ secrets.EARTHDATA_PASS }}')
+          jobs = hyp3.find_jobs()
+          running = [j for j in jobs if not j.complete()]
+          succeeded = [j for j in jobs if j.succeeded()]
+          succeeded_ids = {j.job_id for j in succeeded}
+          new_ids = succeeded_ids - already_processed
+
+          print(f'Running/Pending: {len(running)}, Succeeded: {len(succeeded)}, New (unprocessed): {len(new_ids)}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              if running or not new_ids:
+                  f.write('ready=false\n')
+              else:
+                  f.write('ready=true\n')
+                  f.write('new_ids=' + ','.join(sorted(succeeded_ids)) + '\n')
+          "
+
   process-geosentry:
+    needs: check-hyp3
+    if: needs.check-hyp3.outputs.ready == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -78,13 +118,18 @@ jobs:
             echo "No extracted .tif products present yet; skipping cache upload."
           fi
 
-      - name: Commit & Push Updated CSVs and Parquets
+      - name: Record processed HyP3 job IDs
+        run: |
+          mkdir -p data/processed
+          echo "${{ needs.check-hyp3.outputs.new_ids }}" | tr ',' '\n' > data/processed/.last_processed_job_ids.txt
+
+      - name: Commit & Push Updated CSVs, Parquets, and Job State
         run: |
           git config user.name "geosentry-bot"
           git config user.email "bot@geosentry.local"
+          git add data/processed/.last_processed_job_ids.txt || true
           git add data/processed/*/building_timeseries_*.csv data/processed/*/building_timeseries_*.parquet || true
           git add data/processed/*/building_features_*.csv data/processed/*/building_features_*.parquet || true
           git add data/processed/*/ps_points_*.csv data/processed/*/ps_points_*.geojson || true
           git diff --staged --quiet || git commit -m "chore: auto-update GeoSentry MintPy & building outputs"
           git push
-
