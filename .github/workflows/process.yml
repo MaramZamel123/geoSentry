@@ -79,7 +79,7 @@ jobs:
 
       - name: Configure NASA Earthdata .netrc
         run: |
-          echo "machine urs.earthdata.nasa.gov login ${{ secrets.EARTHDATA_USER }} password${{ secrets.EARTHDATA_PASS }}" > ~/.netrc
+          echo "machine urs.earthdata.nasa.gov login ${{ secrets.EARTHDATA_USER }} password ${{ secrets.EARTHDATA_PASS }}" > ~/.netrc
           chmod 600 ~/.netrc
 
       - name: Restore previous cropped HyP3 stack from GitHub Release
@@ -106,4 +106,31 @@ jobs:
         run: |
           if compgen -G "data/processed/*/hyp3/products/*/*.tif" > /dev/null; then
             tar -czf /tmp/hyp3_cropped_products.tar.gz data/processed/*/hyp3/products
-            if gh release view hyp3
+            if gh release view hyp3-cache >/dev/null 2>&1; then
+              gh release upload hyp3-cache /tmp/hyp3_cropped_products.tar.gz --clobber
+            else
+              gh release create hyp3-cache /tmp/hyp3_cropped_products.tar.gz \
+                --title "HyP3 Cropped Interferogram Cache" \
+                --notes "Auto-maintained cropped GeoTIFF cache for incremental MintPy runs."
+            fi
+            rm -f /tmp/hyp3_cropped_products.tar.gz
+          else
+            echo "No extracted .tif products present yet; skipping cache upload."
+          fi
+
+      - name: Record processed HyP3 job IDs
+        if: needs.check-hyp3.outputs.new_ids != ''
+        run: |
+          mkdir -p data/processed
+          echo "${{ needs.check-hyp3.outputs.new_ids }}" | tr ',' '\n' > data/processed/.last_processed_job_ids.txt
+
+      - name: Commit & Push Updated CSVs, Parquets, and Job State
+        run: |
+          git config user.name "geosentry-bot"
+          git config user.email "bot@geosentry.local"
+          git add data/processed/.last_processed_job_ids.txt || true
+          git add data/processed/*/building_timeseries_*.csv data/processed/*/building_timeseries_*.parquet || true
+          git add data/processed/*/building_features_*.csv data/processed/*/building_features_*.parquet || true
+          git add data/processed/*/ps_points_*.csv data/processed/*/ps_points_*.geojson || true
+          git diff --staged --quiet || git commit -m "chore: auto-update GeoSentry MintPy & building outputs"
+          git push
