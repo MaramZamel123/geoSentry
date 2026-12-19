@@ -50,7 +50,7 @@ jobs:
 
   process-geosentry:
     needs: check-hyp3
-    if: true
+    if: needs.check-hyp3.outputs.ready == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
