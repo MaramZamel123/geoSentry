@@ -1,6 +1,10 @@
 name: GeoSentry Auto Process (MintPy + Spatial Join)
 
 on:
+  workflow_run:
+    workflows: ["GeoSentry Auto Submit (All 3 Clusters)"]
+    types:
+      - completed
   schedule:
     # Checks every 2 hours on days 1-3 of Jan, Apr, Jul, Oct (every 3 months)
     - cron: '0 */2 1-3 1,4,7,10 *'
@@ -11,6 +15,8 @@ permissions:
 
 jobs:
   check-hyp3:
+    # Only run on workflow_run if Auto Submit succeeded; always allow schedule/manual runs
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     outputs:
       ready: ${{ steps.check.outputs.ready }}
@@ -51,6 +57,9 @@ jobs:
   process-geosentry:
     needs: check-hyp3
     if: needs.check-hyp3.outputs.ready == 'true'
+    concurrency:
+      group: geosentry-process
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -132,5 +141,4 @@ jobs:
           git add data/processed/*/building_timeseries_*.csv data/processed/*/building_timeseries_*.parquet || true
           git add data/processed/*/building_features_*.csv data/processed/*/building_features_*.parquet || true
           git add data/processed/*/ps_points_*.csv data/processed/*/ps_points_*.geojson || true
-          git diff --staged --quiet || git commit -m "chore: auto-update GeoSentry MintPy & building outputs"
-          git push
+          git diff --staged --quiet || (git commit -m "chore: auto-update GeoSentry MintPy & building outputs" && git pull --rebase && git push)
