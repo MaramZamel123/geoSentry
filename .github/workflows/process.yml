@@ -2,8 +2,8 @@ name: GeoSentry Auto Process (MintPy + Spatial Join)
 
 on:
   schedule:
-    # Checks every 2 hours on days 1-3 of Jan, May, Sep
-    - cron: '0 */2 1-3 1,5,9 *'
+    # Checks every 2 hours on days 1-3 of Jan, Apr, Jul, Oct (every 3 months)
+    - cron: '0 */2 1-3 1,4,7,10 *'
   workflow_dispatch:
 
 permissions:
