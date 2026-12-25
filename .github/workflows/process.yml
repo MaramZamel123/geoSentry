@@ -142,3 +142,15 @@ jobs:
           git add data/processed/*/building_features_*.csv data/processed/*/building_features_*.parquet || true
           git add data/processed/*/ps_points_*.csv data/processed/*/ps_points_*.geojson || true
           git diff --staged --quiet || (git commit -m "chore: auto-update GeoSentry MintPy & building outputs" && git pull --rebase && git push)
+
+      - name: Trigger downstream ML forecasting pipeline
+        if: success()
+        env:
+          DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+        run: |
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
+            https://api.github.com/repos/Bassant120240302/InSAR-Subsidence-ML/dispatches \
+            -d '{"event_type":"geosentry-updated"}'
+
